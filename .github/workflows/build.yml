@@ -1,5 +1,9 @@
 name: Build Repo
-on: [push]
+on:
+  push:
+    paths:
+      - 'debs/**'
+      - 'Release'
 permissions:
   contents: write
 jobs:
@@ -12,9 +16,10 @@ jobs:
           mkdir -p debs
           dpkg-scanpackages -m ./debs > Packages
           bzip2 -fks Packages
+          sed -i "s/^Version:.*/Version: 1.$(date +%s)/" Release
       - run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add Packages Packages.bz2
+          git add Packages Packages.bz2 Release
           git commit -m "Update Repo" || exit 0
           git push
