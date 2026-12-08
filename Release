@@ -1,0 +1,8 @@
+Origin: XyroOS3
+Label: XyrOS
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: Hi, i am creating an redesign for iOS called XyrOS if you want the whole new design you can download all tweaks
