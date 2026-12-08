@@ -14,3 +14,19 @@ Description: Neon styling for native Control Center controls without replacing t
 Author: Michael
 Name: Neon Control Center
 
+Package: com.pookjw.cauxo
+Version: 1.1
+Architecture: iphoneos-arm64
+Maintainer: pookjw
+Installed-Size: 240
+Depends: firmware (>= 16.0)
+Filename: ./debs/com.pookjw.cauxo_1.1_iphoneos-arm64.deb
+Size: 23728
+MD5sum: bb7c8a5bd2eb13a945197f5ac0b30e7f
+SHA1: 0917a7267f4ee7ca0c5b0660b64085fd46a2c46c
+SHA256: c99d12355b31ee9bd79a2ce087009c0998d9fc450bebc4434e2db601dbc65d61
+Section: Tweaks
+Description: Hello World!
+Author: pookjw
+Name: Cauxo
+
