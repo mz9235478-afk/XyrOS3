@@ -30,6 +30,22 @@ Description: Dark Xyro quick-settings restyle for native Control Center modules 
 Author: Michael
 Name: Xyro Control Center
 
+Package: com.michael.xyroadblock
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: Michael
+Installed-Size: 68
+Depends: ellekit
+Filename: ./debs/Xyro-AdBlock-0.1.0.deb
+Size: 3224
+MD5sum: 4a6088d32b7c69507375dd0d8bdfd472
+SHA1: 63571a2d43724618fee19cce3e7c58862e71e1a2
+SHA256: e430dd06f1c4d2b5a039e22e8836d257da3e15e15eab9a1b244a8d9a18d8f069
+Section: Tweaks
+Description: Rootless domain-level ad blocking for iOS apps.
+Author: Michael
+Name: Xyro AdBlock
+
 Package: com.michael.xyrostatusbar
 Version: 0.3.0
 Architecture: iphoneos-arm64
