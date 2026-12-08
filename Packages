@@ -48,3 +48,30 @@ Description: Experimental software lock-screen PIN for rootless arm64e iOS 16.5.
 Author: alexia <me@alexia.lol>
 Name: Fakepass Reborn
 
+Package: palera1n
+Version: 3.0.0
+Architecture: iphoneos-arm64
+Maintainer: palera1n team
+Filename: ./debs/palera1n-iphoneos-arm64.deb
+Size: 3789984
+MD5sum: 96d296635fde4d820a8891fbcd5d1cdc
+SHA1: cab41c6b441dcaf5fc67900ab65b32508bedcf4f
+SHA256: fcb5a6ea6d947bc188a4cf6e9de62a8282d9669893444485216b9cc16f0a65b3
+Section: Utilities
+Priority: optional
+Homepage: https://palera.in
+Description: iOS 15.0+ semi-tethered checkm8 jailbreak
+ palera1n is an iOS/iPadOS 15.0+ semi tethered jailbreak
+ based on the checkm8 exploit.
+ .
+ palera1n is able to jailbreak the device in fakefs-rootful mode,
+ where / is writable, as well as rootless mode, where / cannot be
+ written to.
+ .
+ IMPORTANT: This does NOT make palera1n untethered or allow you to
+ jailbreak your current device without a computer. It just allows
+ you to jailbreak another iDevice using this device, given you have
+ an appropriate cable. Also, the success rate is likely to be bad.
+Author: palera1n team
+Name: palera1n
+
