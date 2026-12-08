@@ -46,6 +46,22 @@ Description: Redesigned status bar with connected neon-glass time and status pan
 Author: Michael
 Name: Xyro Status Bar
 
+Package: com.michael.xyrostatusbar
+Version: 0.3.0
+Architecture: iphoneos-arm64
+Maintainer: Michael
+Installed-Size: 72
+Depends: ellekit
+Filename: ./debs/com.michael.xyrostatusbar_0.3.0_iphoneos-arm64.deb
+Size: 10216
+MD5sum: e8b8dc98e2d8a609667fe5f1c296306b
+SHA1: e2bf6e4eb73b92615060cfa02322081ca6dc21e8
+SHA256: 51b00d63adba09e6c23a4ca5827a1bec8a6b48e33bea3e3a7e83356cf0225ea7
+Section: Tweaks
+Description: Redesigned status bar with visible grouped neon-glass time and status panels.
+Author: Michael
+Name: Xyro Status Bar
+
 Package: com.pookjw.cauxo
 Version: 1.1
 Architecture: iphoneos-arm64
