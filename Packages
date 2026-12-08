@@ -14,6 +14,22 @@ Description: Neon styling for native Control Center controls without replacing t
 Author: Michael
 Name: Neon Control Center
 
+Package: com.michael.androidcc
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Michael
+Installed-Size: 68
+Depends: ellekit
+Filename: ./debs/Xyro-Control-Center-1.0.0.deb
+Size: 6938
+MD5sum: ccfa6b8ba09188caad39aa8bd1460c76
+SHA1: 3cf5810a293648ed8062343fc2bbf8c60e62c9ce
+SHA256: b2be0c601813dbc323a7531b18c1ed1d93b876a3943a58444c15cfa11c2a23d6
+Section: Tweaks
+Description: Dark Xyro quick-settings restyle for native Control Center modules and controls.
+Author: Michael
+Name: Xyro Control Center
+
 Package: com.michael.xyrostatusbar
 Version: 0.3.0
 Architecture: iphoneos-arm64
