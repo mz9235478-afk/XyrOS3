@@ -1,0 +1,16 @@
+Package: com.michael.androidcc
+Version: 0.9.0
+Architecture: iphoneos-arm64
+Maintainer: Michael
+Installed-Size: 88
+Depends: ellekit
+Filename: ./debs/com.michael.androidcc_0.9.0_iphoneos-arm64.deb
+Size: 4860
+MD5sum: 4baa43fbdc96f34c1d1f337cbd7d5102
+SHA1: d402e5a300e5fd936e2fb90c56ee3c95c5dbde1c
+SHA256: 8d7db150b1f8ccd0b84633d1285dd387cfc2c74550021dc69901bfa17ece0ddb
+Section: Tweaks
+Description: Neon styling for native Control Center controls without replacing their actions.
+Author: Michael
+Name: Neon Control Center
+
