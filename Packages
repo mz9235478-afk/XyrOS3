@@ -46,22 +46,6 @@ Description: Redesigned status bar with visible grouped neon-glass time and stat
 Author: Michael
 Name: Xyro Status Bar
 
-Package: com.michael.xyrostatusbar
-Version: 0.4.0
-Architecture: iphoneos-arm64
-Maintainer: Michael
-Installed-Size: 72
-Depends: ellekit
-Filename: ./debs/Xyro-Status-Bar-0.4.0.deb
-Size: 11200
-MD5sum: cb3d09840e434f7eb962621d8de7fd45
-SHA1: 8dec2b0495f0d9a6befb1f991c340fca540c66c1
-SHA256: 8867406c1c8811fec3d2962613663b316419017dc2bc182c799243e6b5ff7902
-Section: Tweaks
-Description: Custom geometric Xyro status bar with live time, network, and battery data.
-Author: Michael
-Name: Xyro Status Bar
-
 Package: net.cadoth.fakepass
 Version: 0.1.5
 Architecture: iphoneos-arm64
