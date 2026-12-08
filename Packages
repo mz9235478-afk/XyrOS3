@@ -14,6 +14,22 @@ Description: Neon styling for native Control Center controls without replacing t
 Author: Michael
 Name: Neon Control Center
 
+Package: com.michael.xyrostatusbar
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: Michael
+Installed-Size: 68
+Depends: ellekit
+Filename: ./debs/com.michael.xyrostatusbar_0.1.0_iphoneos-arm64.deb
+Size: 5294
+MD5sum: d370bacd88f40dfcb3cc17a0d3a18b37
+SHA1: d1c26a18522393896e09e19b13b4e1b479f4c71d
+SHA256: 8f1879323496180a15218a079d838f03667b1f82c3631514098ef224c784e79e
+Section: Tweaks
+Description: Dark neon-glass redesign for the native iOS status bar.
+Author: Michael
+Name: Xyro Status Bar
+
 Package: com.pookjw.cauxo
 Version: 1.1
 Architecture: iphoneos-arm64
