@@ -1,5 +1,7 @@
 name: Build Repo
-on: [push]
+on:
+  push:
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
@@ -10,13 +12,28 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y dpkg-dev bzip2 gzip xz-utils
       - run: |
           mkdir -p debs
-          dpkg-scanpackages -m ./debs > Packages
+          dpkg-scanpackages -m ./debs > Packages || true
           bzip2 -fks Packages
           gzip -fkn Packages
           xz -fks Packages
-          printf "Origin: XyroOS3\nLabel: XyrOS\nSuite: stable\nVersion: 1.0\nCodename: ios\nArchitectures: iphoneos-arm iphoneos-arm64\nComponents: main\nDescription: Hi, i am creating an redesign for iOS called XyrOS if you want the whole new design you can download all tweaks\n" > Release
-          printf "MD5Sum:\n %s %s Packages\n %s %s Packages.bz2\n %s %s Packages.gz\n %s %s Packages.xz\n" "$(md5sum Packages | cut -d' ' -f1)" "$(wc -c < Packages)" "$(md5sum Packages.bz2 | cut -d' ' -f1)" "$(wc -c < Packages.bz2)" "$(md5sum Packages.gz | cut -d' ' -f1)" "$(wc -c < Packages.gz)" "$(md5sum Packages.xz | cut -d' ' -f1)" "$(wc -c < Packages.xz)" >> Release
-          printf "SHA256:\n %s %s Packages\n %s %s Packages.bz2\n %s %s Packages.gz\n %s %s Packages.xz\n" "$(sha256sum Packages | cut -d' ' -f1)" "$(wc -c < Packages)" "$(sha256sum Packages.bz2 | cut -d' ' -f1)" "$(wc -c < Packages.bz2)" "$(sha256sum Packages.gz | cut -d' ' -f1)" "$(wc -c < Packages.gz)" "$(sha256sum Packages.xz | cut -d' ' -f1)" "$(wc -c < Packages.xz)" >> Release
+          echo "Origin: XyroOS3" > Release
+          echo "Label: XyrOS" >> Release
+          echo "Suite: stable" >> Release
+          echo "Version: 1.0" >> Release
+          echo "Codename: ios" >> Release
+          echo "Architectures: iphoneos-arm iphoneos-arm64" >> Release
+          echo "Components: main" >> Release
+          echo "Description: XyrOS Redesign Repository" >> Release
+          echo "MD5Sum:" >> Release
+          echo " $(md5sum Packages | cut -d' ' -f1) $(wc -c < Packages) Packages" >> Release
+          echo " $(md5sum Packages.bz2 | cut -d' ' -f1) $(wc -c < Packages.bz2) Packages.bz2" >> Release
+          echo " $(md5sum Packages.gz | cut -d' ' -f1) $(wc -c < Packages.gz) Packages.gz" >> Release
+          echo " $(md5sum Packages.xz | cut -d' ' -f1) $(wc -c < Packages.xz) Packages.xz" >> Release
+          echo "SHA256:" >> Release
+          echo " $(sha256sum Packages | cut -d' ' -f1) $(wc -c < Packages) Packages" >> Release
+          echo " $(sha256sum Packages.bz2 | cut -d' ' -f1) $(wc -c < Packages.bz2) Packages.bz2" >> Release
+          echo " $(sha256sum Packages.gz | cut -d' ' -f1) $(wc -c < Packages.gz) Packages.gz" >> Release
+          echo " $(sha256sum Packages.xz | cut -d' ' -f1) $(wc -c < Packages.xz) Packages.xz" >> Release
       - run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
