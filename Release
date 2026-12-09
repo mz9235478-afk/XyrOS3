@@ -7,12 +7,12 @@ Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: XyrOS Redesign Repository
 MD5Sum:
- f24b89a1a441ae9cba1df2e1e9e0bf09 3347 Packages
- bb10c937fe277f1e015fa57353f41447 1542 Packages.bz2
- 6516494d4ece60bb9b433ae133498200 1427 Packages.gz
- f3c69e8c28731689186fbd530a6c14d5 1480 Packages.xz
+ b0b2a3544a51ad0bf31b3d575aec2604 3841 Packages
+ ec4aaf5668a522afd049f3cf2c134a91 1734 Packages.bz2
+ 4a65a316ac28a60296fdb870c505e856 1620 Packages.gz
+ 17ea618c8ab92b6776e47b9f5199c649 1660 Packages.xz
 SHA256:
- 8e7b6b0eba0ac583e6715aad368b0f3e6d29f3cfb7eeb5dcc3b4a2ca16461c5a 3347 Packages
- 965b12d7d8639044c61fff87777f4b7f504633fc9fe2b5433d350caa1cf79795 1542 Packages.bz2
- bd4c5e2dd02ff4bc9ecd6d63bea32049e4c5fc5524b27fbc6f6452bff235bbdd 1427 Packages.gz
- 31310d5d05e8d35725c62fd2d8f00092a8c917a159e4291fe71fe68d6cc8678e 1480 Packages.xz
+ 25b296002602b26cd534bca43f68f186a6165b2779a003bce23839eefbf72d19 3841 Packages
+ 8d7d5abc4eb5b138f10ae537eb9526e6ad70972c4f1bb0ddd7fbcf0264dfeb01 1734 Packages.bz2
+ 6359b8a2054ac2e0d40e7f1cae5d88cd21fcd0637f3fde484ce161bce5d109e8 1620 Packages.gz
+ 982ed53e0ead643ee414b7286e4d7fa1f1f99ff411bc64811441a3d084151b18 1660 Packages.xz
