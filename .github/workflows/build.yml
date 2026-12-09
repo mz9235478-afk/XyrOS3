@@ -1,16 +1,31 @@
 name: Build Repo
 on:
   push:
+    paths:
+      - 'debs/**'
+      - '.github/workflows/build.yml'
   workflow_dispatch:
+
+concurrency:
+  group: repo-build
+  cancel-in-progress: true
+
 permissions:
   contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: sudo apt-get update && sudo apt-get install -y dpkg-dev bzip2 gzip xz-utils
-      - run: |
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Install tools
+        run: sudo apt-get update && sudo apt-get install -y dpkg-dev bzip2 gzip xz-utils
+
+      - name: Generate Packages and Release
+        run: |
           mkdir -p debs
           dpkg-scanpackages -m ./debs > Packages || true
           bzip2 -fks Packages
@@ -34,9 +49,12 @@ jobs:
           echo " $(sha256sum Packages.bz2 | cut -d' ' -f1) $(wc -c < Packages.bz2) Packages.bz2" >> Release
           echo " $(sha256sum Packages.gz | cut -d' ' -f1) $(wc -c < Packages.gz) Packages.gz" >> Release
           echo " $(sha256sum Packages.xz | cut -d' ' -f1) $(wc -c < Packages.xz) Packages.xz" >> Release
-      - run: |
+
+      - name: Commit and Push
+        run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add Packages Packages.bz2 Packages.gz Packages.xz Release
           git commit -m "Update Repo" || exit 0
+          git pull --rebase origin main
           git push
