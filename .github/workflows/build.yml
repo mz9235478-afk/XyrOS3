@@ -28,9 +28,9 @@ jobs:
         run: |
           mkdir -p debs
           dpkg-scanpackages -m ./debs > Packages || true
-          bzip2 -fks Packages
-          gzip -fkn Packages
-          xz -fks Packages
+          bzip2 -c Packages > Packages.bz2
+          gzip -c Packages > Packages.gz
+          xz -c Packages > Packages.xz
           echo "Origin: XyroOS3" > Release
           echo "Label: XyrOS" >> Release
           echo "Suite: stable" >> Release
