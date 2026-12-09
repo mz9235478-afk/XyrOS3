@@ -1,8 +1,18 @@
 Origin: XyroOS3
 Label: XyrOS
 Suite: stable
-Version: 1.1796755399
+Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
-Description: Hi, i am creating an redesign for iOS called XyrOS if you want the whole new design you can download all tweaks
+Description: XyrOS Redesign Repository
+MD5Sum:
+ f24b89a1a441ae9cba1df2e1e9e0bf09 3347 Packages
+ bb10c937fe277f1e015fa57353f41447 1542 Packages.bz2
+ 6516494d4ece60bb9b433ae133498200 1427 Packages.gz
+ f3c69e8c28731689186fbd530a6c14d5 1480 Packages.xz
+SHA256:
+ 8e7b6b0eba0ac583e6715aad368b0f3e6d29f3cfb7eeb5dcc3b4a2ca16461c5a 3347 Packages
+ 965b12d7d8639044c61fff87777f4b7f504633fc9fe2b5433d350caa1cf79795 1542 Packages.bz2
+ bd4c5e2dd02ff4bc9ecd6d63bea32049e4c5fc5524b27fbc6f6452bff235bbdd 1427 Packages.gz
+ 31310d5d05e8d35725c62fd2d8f00092a8c917a159e4291fe71fe68d6cc8678e 1480 Packages.xz
