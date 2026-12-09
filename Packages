@@ -113,3 +113,27 @@ Depiction: https://repo.alexia.lol/depictions/net.cadoth.fakepass
 Name: FakePass
 Sileodepiction: https://repo.alexia.lol/sileo-depictions/net.cadoth.fakepass.json
 
+Package: net.limneos.aquaboardx
+Version: 2.0-58
+Architecture: iphoneos-arm
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 755
+Depends: mobilesubstrate, preferenceloader, firmware (>= 11)
+Conflicts: net.limneos.aquaboard, net.limneos.aquaboard8, com.fuyuchi.unlockize
+Filename: ./debs/aquaboardx_2.0-58.deb
+Size: 91932
+MD5sum: 8398be5a05b9f3ff6ab1a66d36515a35
+SHA1: de9ef4f04b065ebe5d2d5fd72880ef7b992d5f17
+SHA256: bf4bc306fc637cdd9db8ea68b742a09a39f50806adc7dbb1e3099af30732785c
+Section: Tweaks
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=aquaboardxDp
+Description: Amazing Water Effects On SpringBoard
+Tag: purpose::extension
+Author: Elias Limneos <limneoselias@gmail.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=aquaboardxDp
+Dev: limneos
+Icon: file:///Library/PreferenceBundles/AquaPrefs.bundle/AquaBoard@2x.png
+Mainlibmd5: e78df9328a5f08b5fb3c483907275267
+Name: AquaBoard XS (iOS 11/12/13/14/15/16)
+Sponsor: thebigboss.org <http://thebigboss.org>
+
